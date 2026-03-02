@@ -1,0 +1,5 @@
+A.URL: É um endereço q nos usa pra acessar um site ou arquivo na internet, tipo o link q aparece no navegador.
+B.HTTP: É o protocolo que faz a comunicação entre o navegador e o servidor , usado pra abrir sites e trocar informação.
+C.TCP: É o que garante que os dados cheguem certinhos e na certa quando quando são enviados pela internet.
+D.IP: É o número que identifica cada computador ou celular na rede, tipo um "endereço" pra achar o aparelho.
+E.DNS: É o sistema que transforma o nome dos site (tipo google.com) no número do IP pra gente conseguir acessar mais fácil.
